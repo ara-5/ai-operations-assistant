@@ -1,0 +1,159 @@
+=== TechFlow SaaS — Q3 2024 Business Performance Report ===
+Prepared by: Finance & Analytics Team
+Date: October 15, 2024
+Classification: Internal — Confidential
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXECUTIVE OVERVIEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Q3 2024 presented a mixed performance picture for TechFlow SaaS. While revenue
+grew 12% year-over-year, we fell short of our Q3 target of 18% growth. Customer
+churn increased to 4.2% — our highest quarterly churn in six quarters — driven
+primarily by mid-market customers citing product complexity and onboarding friction.
+
+Annual Recurring Revenue (ARR): $18.4 million (target: $21.2 million)
+Monthly Recurring Revenue (MRR): $1.53 million
+Net Revenue Retention (NRR): 104% (down from 112% in Q2)
+Customer Acquisition Cost (CAC): $4,200 (up 18% from $3,560 in Q2)
+Customer Lifetime Value (CLV): $31,000 (down from $34,500 in Q2)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+REVENUE BREAKDOWN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+New Business Revenue:         $2.1M  (target: $3.5M)   — MISS (-40%)
+Expansion Revenue:            $0.8M  (target: $0.9M)   — NEAR MISS (-11%)
+Renewal Revenue:             $14.9M  (target: $15.2M)  — NEAR MISS (-2%)
+Professional Services:        $0.6M  (target: $1.6M)   — MISS (-62%)
+
+Revenue by Segment:
+  Enterprise (>500 employees):  $11.2M  (+22% YoY)
+  Mid-Market (50-500):           $5.8M  (+4% YoY)
+  SMB (<50 employees):           $1.4M  (-8% YoY)
+
+Top Performing Products:
+  1. TechFlow Analytics Suite    — $7.2M ARR
+  2. TechFlow Workflow Engine    — $6.1M ARR
+  3. TechFlow Connect (API)      — $3.4M ARR
+  4. TechFlow Insights (new)     — $1.7M ARR
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CUSTOMER METRICS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Total Active Customers:    1,240 (end of Q3)
+New Customers Added:         87  (target: 140)
+Customers Churned:           52  (target: <30)
+Churn Rate:                 4.2% (Q2: 2.8%, Q1: 2.1%)
+
+Churn Analysis by Reason:
+  Product complexity / poor UX:  38%
+  Switched to competitor:        27%  (primary: Orion Analytics)
+  Budget cuts / downsizing:      22%
+  Missing features:              13%
+
+Customer Satisfaction (CSAT):  72/100 (down from 81 in Q2)
+Net Promoter Score (NPS):      +28  (down from +41 in Q2)
+Support ticket volume:         +34% QoQ (record high)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SALES & PIPELINE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Total Pipeline Value (Q4 entering):  $14.8M
+Qualified Opportunities:              312
+Average Deal Size:                   $47,400
+Sales Cycle (average):               68 days (up from 54 days in Q2)
+
+Win Rate:  24% (down from 31% in Q2)
+Primary Loss Reason:
+  1. Lost to Orion Analytics (34% of losses)
+  2. No decision / budget freeze (29%)
+  3. Lost to internal build (18%)
+  4. Price sensitivity (19%)
+
+New Partnerships Signed:  3 (AWS Marketplace, Salesforce AppExchange, HubSpot)
+Expected Pipeline from Partners: $2.2M in Q4
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PRODUCT & ENGINEERING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Features Shipped in Q3:
+  - Redesigned onboarding flow (reduced time-to-value from 14 days to 9 days)
+  - Advanced reporting templates (20 new templates)
+  - SSO integration (SAML 2.0)
+  - Mobile app v2.0 (iOS and Android)
+
+Features Delayed to Q4:
+  - AI-powered anomaly detection (6-week delay — engineering capacity)
+  - Multi-workspace management (delayed — scope expansion)
+  - Salesforce bi-directional sync (delayed by partner API changes)
+
+Platform Uptime:  99.7% (SLA target: 99.9%) → SLA breach in September
+Security Incidents:  1 minor data exposure (contained, no customer impact, reported)
+
+Engineering Headcount:  42 (3 open roles — backend and ML engineers)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MARKETING & DEMAND GENERATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Marketing Qualified Leads (MQLs):    680  (target: 900)
+SQL Conversion Rate:                  31%
+Cost per MQL:                        $210 (up from $165 in Q2)
+Website Unique Visitors:           94,000/month (+12% QoQ)
+Organic Search Traffic:            +28% YoY (SEO investment paying off)
+Paid Ads ROAS:                       2.1x (down from 2.8x in Q2)
+
+Key Campaigns:
+  - "Built for Operations" brand campaign launched — 340,000 impressions
+  - LinkedIn Thought Leadership — 18,000 engagements
+  - Webinar series — 3 events, 1,240 total attendees, 89 SQLs generated
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FINANCIALS & OPERATING METRICS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Gross Margin:           68% (target: 72%)
+Operating Expenses:     $5.9M/month
+Burn Rate:              $1.2M/month (net)
+Runway:                 18 months at current burn
+EBITDA:                 -$3.6M (Q3)  YTD: -$9.2M
+
+Headcount:  127 total (Sales: 28 | Engineering: 42 | CS: 18 | Marketing: 14 | G&A: 25)
+Q3 Hires:   9 | Q3 Departures: 6 (including 2 senior engineers — attrition concern)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+KEY RISKS IDENTIFIED
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. CHURN ACCELERATION — Mid-market segment losing confidence; if churn hits 6%
+   in Q4 we will miss ARR targets by over $3M and trigger covenant review.
+
+2. COMPETITIVE PRESSURE — Orion Analytics closed a $40M Series C in September
+   and is aggressively pricing at 30% below TechFlow in the mid-market.
+
+3. ENGINEERING CAPACITY — 3 open roles + 2 senior departures create delivery risk
+   for Q4 product roadmap. AI features are now 6 weeks behind.
+
+4. CAC EFFICIENCY — Rising CAC ($4,200) with falling CLV ($31,000) compresses
+   the LTV:CAC ratio to 7.4x (healthy but trending down from 9.7x in Q1).
+
+5. UPTIME SLA BREACH — September breach could trigger penalty clauses with
+   3 enterprise accounts (combined ARR: $1.8M).
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Q4 PRIORITIES (BOARD APPROVED)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Launch "Churn Shield" programme — dedicated CSM outreach to 80 at-risk accounts
+2. Ship AI anomaly detection by Nov 1 (current priority #1 in engineering)
+3. Launch competitive win-back campaign targeting Orion defectors
+4. Close 2 of 3 open engineering roles by Oct 31
+5. Stabilise platform uptime to 99.9% before Q4 enterprise renewals
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+END OF REPORT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
